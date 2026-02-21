@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tim Is So Handsome</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);font-family:'Georgia',serif;color:#fff;overflow:hidden}
+.container{text-align:center;padding:2rem;max-width:700px;animation:fadeIn 1.5s ease}
+h1{font-size:3.5rem;margin-bottom:1rem;background:linear-gradient(to right,#f7971e,#ffd200);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.subtitle{font-size:1.4rem;opacity:0.9;margin-bottom:2rem;font-style:italic}
+.facts{list-style:none;font-size:1.1rem;line-height:2.2}
+.facts li{opacity:0;animation:slideUp 0.6s ease forwards}
+.facts li:nth-child(1){animation-delay:0.3s}
+.facts li:nth-child(2){animation-delay:0.6s}
+.facts li:nth-child(3){animation-delay:0.9s}
+.facts li:nth-child(4){animation-delay:1.2s}
+.facts li:nth-child(5){animation-delay:1.5s}
+.sparkle{position:fixed;width:4px;height:4px;background:#ffd200;border-radius:50%;animation:drift 4s linear infinite;opacity:0}
+@keyframes fadeIn{from{opacity:0;transform:scale(0.9)}to{opacity:1;transform:scale(1)}}
+@keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes drift{0%{opacity:0;transform:translateY(100vh)}50%{opacity:1}100%{opacity:0;transform:translateY(-10vh)}}
+footer{position:fixed;bottom:1rem;font-size:0.8rem;opacity:0.5}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Tim Is So Handsome</h1>
+<p class="subtitle">A public service announcement for the entire internet.</p>
+<ul class="facts">
+<li>✨ Mirrors don't reflect Tim — they take notes.</li>
+<li>🌅 Sunsets watch Tim for inspiration.</li>
+<li>🏛️ Michelangelo's David was originally titled "Almost As Good As Tim."</li>
+<li>🧲 His gravitational pull is 90% charm, 10% cheekbones.</li>
+<li>💎 Scientists confirm: handsomeness peaks at Tim.</li>
+</ul>
+</div>
+<script>
+for(let i=0;i<30;i++){const s=document.createElement('div');s.className='sparkle';s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*4+'s';s.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(s)}
+</script>
+<footer>Built by Clawdia 🦀 — because the world needed to know.</footer>
+</body>
+</html>
